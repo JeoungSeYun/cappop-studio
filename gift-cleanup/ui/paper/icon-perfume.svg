@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" fill="none"><g>
+<path d="M22.5 9.5C22.5 8.4 23.4 7.5 24.5 7.5H35.5C36.6 7.5 37.5 8.4 37.5 9.5V17.5H22.5V9.5Z" fill="#F5C842" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke="#2E2622" />
+<path d="M26 17.5H34V24H26V17.5Z" fill="#F3E6C4" stroke-width="2.72" stroke-linecap="round" stroke-linejoin="round" stroke="#2E2622" />
+<path d="M14.5 30C14.5 26.7 17.2 24 20.5 24H39.5C42.8 24 45.5 26.7 45.5 30L46.5 48.5C46.5 52.1 43.6 55 40 55H20C16.4 55 13.5 52.1 13.5 48.5L14.5 30Z" fill="#F28BAA" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke="#2E2622" />
+<path d="M30 47.3C25.4 44.2 22.9 41.6 22.9 38.6C22.9 36.3 24.7 34.6 26.8 34.6C28.2 34.6 29.4 35.3 30 36.4C30.6 35.3 31.8 34.6 33.2 34.6C35.3 34.6 37.1 36.3 37.1 38.6C37.1 41.6 34.6 44.2 30 47.3Z" fill="#FFFDF8" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" stroke="#2E2622" />
+<path d="M18.9 30.5L18.5 43.5" stroke-width="3" stroke-linecap="round" stroke="#FFFDF8" />
+<path d="M26.5 11.5V14M30 11.5V14M33.5 11.5V14" stroke-width="2.04" stroke-linecap="round" stroke="#2E2622" />
+<path d="M50.5 7.5C51.2 10.8 51.9 11.5 55.2 12.2C51.9 12.9 51.2 13.6 50.5 16.9C49.8 13.6 49.1 12.9 45.8 12.2C49.1 11.5 49.8 10.8 50.5 7.5Z" fill="#F5C842" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" stroke="#2E2622" />
+<path d="M8.5 17C9 19.2 9.5 19.7 11.7 20.2C9.5 20.7 9 21.2 8.5 23.4C8 21.2 7.5 20.7 5.3 20.2C7.5 19.7 8 19.2 8.5 17Z" fill="#F5C842" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke="#2E2622" />
+<g opacity="0.38" transform="rotate(1.4 30 30) translate(1.3 1.2)">
+<path d="M22.5 9.5C22.5 8.4 23.4 7.5 24.5 7.5H35.5C36.6 7.5 37.5 8.4 37.5 9.5V17.5H22.5V9.5Z" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke="#2E2622" />
+<path d="M14.5 30C14.5 26.7 17.2 24 20.5 24H39.5C42.8 24 45.5 26.7 45.5 30L46.5 48.5C46.5 52.1 43.6 55 40 55H20C16.4 55 13.5 52.1 13.5 48.5L14.5 30Z" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke="#2E2622" />
+</g>
+</g></svg>
